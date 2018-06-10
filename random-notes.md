@@ -13,7 +13,7 @@
 - JS.js, acorn JS
 - CNC js: previsualise gcode
 
-# What goes in
+## What goes in
 
 - JS as live coding language
 - A N other high-level scripting language
@@ -22,16 +22,16 @@
 - Reference to custom functions - APIs for extension, embedding etc.
 - Feedback from printer server and other clients
 
-# What comes out
+## What comes out
 
 - gcode (scheduled)
 - browser DOM updates
 
-# What lives inside
+## What lives inside
 
 - Some universal AST for printer driving, with embedded gcode
 
-# TO DO
+## TO DO
 
 - Look at particular parser generators - spike tests
 - Look at gcode generation - spike tests
