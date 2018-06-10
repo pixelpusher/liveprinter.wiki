@@ -1,5 +1,3 @@
-# parsing
-
 A quick look at parsing and parser generators.
 
 - [*Acorn*](https://github.com/acornjs/acorn): a small, fast Javascript parser. Returns an [ESTree](https://github.com/estree/estree).
